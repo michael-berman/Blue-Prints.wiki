@@ -4,6 +4,8 @@ App
 * MainPage (all components go here)
 * Footer
 
+![](https://i.imgur.com/alfPFB4.png)
+
 Navbar
 * SearchBar
 * Create Project Button
