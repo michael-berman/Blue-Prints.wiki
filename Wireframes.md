@@ -1,2 +1,2 @@
 Front Page 
-[[/Users/michaelberman/Desktop/Main screen.png]]
+[/Users/michaelberman/Desktop/Main screen.png]
