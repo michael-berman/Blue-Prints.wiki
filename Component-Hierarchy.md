@@ -16,6 +16,8 @@ SessionForm Page
 * Sign up button
 * Forget username/ password
 
+![](https://i.imgur.com/EfkreoU.png)
+
 Project page view (project show container)
 * pictures 
 * likes and favorites
