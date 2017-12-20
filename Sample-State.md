@@ -1,4 +1,4 @@
-`
+```
 {
   entities: {
     projects: {
@@ -63,4 +63,4 @@
     email: "mberman@example.com",
   }
 }
-`
+```
