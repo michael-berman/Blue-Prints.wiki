@@ -3,6 +3,10 @@ Users
 * Username
 * Email
 * Password_digest
+* Collection (association)
+* Given likes or followed (association)
+* Created projects (association)
+* Written Comments (association)
 * Timestamps
 
 Projects
