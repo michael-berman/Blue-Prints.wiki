@@ -9,7 +9,7 @@
         pictures: [step1.img_url, step2.img_url, step3.img_url],
         author_id: 4,
         favorites/ follows: 1490,
-        comment_ids: [1, 2, 9],
+        comment_ids: [1],
         // current_user_followed allows us to know whether to delete a favorite for a project
         current_user_favorited: false
       },
@@ -20,7 +20,7 @@
         pictures: [step1.img_url, step2.img_url, step3.img_url, step4.img_url],
         author_id: 7,
         favorites/ follows: 14,
-        comment_ids: [13, 18, 29],
+        comment_ids: [13, 18],
         // current_user_followed allows us to know whether to delete a favorite for a project
         current_user_favorited: true
       },
@@ -31,9 +31,35 @@
         pictures: [step1.img_url, step2.img_url, step3.img_url, step4.img_url, step5.img_url, step6.img_url],
         author_id: 6,
         favorites/ follows: 643,
-        comment_ids: [22, 31, 32],
+        comment_ids: [22],
         // current_user_followed allows us to know whether to delete a favorite for a project
         current_user_favorited: false
+      },
+    },
+    comments: {
+      1: {
+        id: 1,
+        body: "Can't wait to make one and use it!",
+        author_id: 11,
+        project_id: 3
+      },
+      13: {
+        id: 13,
+        body: "I need more coffee!!",
+        author_id: 25,
+        project_id: 6
+      },
+      18: {
+        id: 18,
+        body: "This would soooo make brewing coffee way easier",
+        author_id: 22,
+        project_id: 6
+      },
+      22: {
+        id: 22,
+        body: "I don't even understand how you can come up with that",
+        author_id: 7,
+        project_id: 8
       },
     },
     users: {
