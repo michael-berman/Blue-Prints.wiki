@@ -10,21 +10,28 @@
 
 ## Backend Routes
 # Users
-* GET /api/users - returns the user information for the User Search feature
-* POST /api/users - sign up
+* GET /api/users => returns the user information for the User Search feature
+* POST /api/users => sign up
 
 # Projects
-* GET /api/projects - returns projects that are recent
-* GET /api/projects/featured - returns projects that have most follows
-* GET /api/projects/:project_id - returns specific project depending on id
-* POST /api/project - creates a project
-* PATCH /api/projects/:project_id - edit a project
-* DELETE /api/project/:project_id - remove a project
+* GET /api/projects => returns projects that are recent
+* GET /api/projects/featured => returns projects that have most follows
+* GET /api/projects/:project_id => returns specific project depending on id
+* POST /api/project => creates a project
+* PATCH /api/projects/:project_id => edit a project
+* DELETE /api/project/:project_id => remove a project
 
 # Comments
-* GET /api/projects/:project_id/comments - returns comments for a specific project
-* POST /api/projects/:project_id/comments - create a comment for a specific project
-* DELETE /api/projects/:project_id/comments/:comment_id - remove a comment on a project
+* GET /api/projects/:project_id/comments => returns comments for a specific project
+* POST /api/projects/:project_id/comments => create a comment for a specific project
+* DELETE /api/projects/:project_id/comments/:comment_id => remove a comment on a project
+
+# Favorites
+* GET /api/projects/:project_id/favorites => returns favorites for a specific project
+* POST /api/projects/:project_id/favorites => create a favorites for a specific project
+* DELETE /api/projects/:project_id/favorites/:favorite_id=> remove a favorite on a project
 
 # Categories
-* GET /api/catagories/:categories_id
+* GET /api/categories/:categories_id => returns projects for certain category
+* POST /api/categories => creates a new category
+
