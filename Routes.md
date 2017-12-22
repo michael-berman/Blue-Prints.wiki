@@ -3,10 +3,10 @@
 * /login
 * /users/:user_id => For member profile and own project collection
 * /register (signup)
-* /featured //This is for projects that have many follows
-* /project/:project_id //Show page for specific project and comments will be fetched automatically
-* /project/new //To create to project
-* /project/:project_id/edit //Edit page for specific project
+* /featured => This is for projects that have many follows
+* /project/:project_id => Show page for specific project and comments will be fetched automatically
+* /project/new => To create to project
+* /project/:project_id/edi => Edit page for specific project
 
 ## Backend Routes
 # Users
