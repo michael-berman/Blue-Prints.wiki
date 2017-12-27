@@ -1,12 +1,12 @@
 Home Page 
 
-![](https://i.imgur.com/alfPFB4.png)
+![](https://i.imgur.com/ENLtQZh.png)
 
 Login/Signup Page
-![](url)
+![](https://i.imgur.com/Z3HPV28.png)
 
 Project Create Page
-![](url)
+![](https://i.imgur.com/ip5ViqV.png)
 
 Project Show Page
-![](url)
+![](https://i.imgur.com/SbYOryV.png)
