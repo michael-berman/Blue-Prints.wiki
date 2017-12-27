@@ -20,9 +20,9 @@
 * GET /api/projects => returns projects that are recent
 * GET /api/projects/featured => returns projects that have most follows
 * GET /api/projects/:project_id => returns specific project depending on id
-* POST /api/project => creates a project
+* POST /api/projects => creates a project
 * PATCH /api/projects/:project_id => edit a project
-* DELETE /api/project/:project_id => remove a project
+* DELETE /api/projects/:project_id => remove a project
 
 ## Images 
 * GET /api/projects/:project_id/images => returns images for a specific project
