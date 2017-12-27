@@ -5,9 +5,8 @@
 * /register (signup)
 * /featured => This is for projects that have many follows
 * /project/:project_id => Show page for specific project and comments will be fetched automatically
-* /project/new => To create a project
-* /project/:project_id/edit => Edit page for specific project
-* /category => Show page for projects within one category
+* /project/new => To create to project
+* /project/:project_id/edi => Edit page for specific project
 
 ## Backend Routes
 # Users
@@ -22,17 +21,20 @@
 * PATCH /api/projects/:project_id => edit a project
 * DELETE /api/project/:project_id => remove a project
 
+# Images 
+* GET /api/projects/:project_id/images => returns images for a specific project
+* POST /api/projects/:project_id/images => Upload an image for a specific project
+* DELETE /api/images/:image_id=> remove an image on a project
+
 # Comments
 * GET /api/projects/:project_id/comments => returns comments for a specific project
 * POST /api/projects/:project_id/comments => create a comment for a specific project
-* DELETE /api/projects/:project_id/comments/:comment_id => remove a comment on a project
+* DELETE /api/comments/:comment_id => remove a comment on a project
 
-# Favorites
+# Favorites (Bonus, once rest of features of finished)
 * GET /api/projects/:project_id/favorites => returns favorites for a specific project
 * POST /api/projects/:project_id/favorites => create a favorites for a specific project
 * DELETE /api/projects/:project_id/favorites/:favorite_id=> remove a favorite on a project
 
 # Categories
 * GET /api/categories/:categories_id => returns projects for certain category
-* POST /api/categories => creates a new category
-
