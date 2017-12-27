@@ -7,7 +7,7 @@
 * Given likes or followed (association)
 * Created projects (association)
 * Written Comments (association)
-* Timestamps
+* Time stamps
 
 ## Projects
 * Title
