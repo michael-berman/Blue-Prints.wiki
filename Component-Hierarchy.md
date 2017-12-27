@@ -34,37 +34,50 @@
 ***
 
 ## MainApp
+* Sliding home page component
+ * 3 pages of (Let's make a ...)
+* Featured home page component
+ * Could use general featured project component
+ * Project item component
+  * mapStatetoProps contains title, author, and category
+  * mapDispatchtoProps contains fetchProject
 
 ![](https://i.imgur.com/ENLtQZh.png)
 
 ***
 
-## SessionForm Page
-* Session login form (can login through 3rd party websites)
-* Sign up button
-* Forget username/ password
+## SessionForm/Signup Page
+* Login form component
+ * Only difference between login and signup in the form is the email field for signup
+ * Google button for login/signup with google login component (bonus)
+ * mapStatetoProps give state to input fields
+ * mapDispatchtoProps contains fetchCurrentUser
+* Article html element for welcome to blue prints
 
 ![](https://i.imgur.com/Z3HPV28.png)
 
 ***
 
 ## Project page view (project show container)
-* pictures 
-* likes and favorites
-* comments at the bottom
+* Project show component
+ * mapStatetoProps contains project name, author, category and pictures
+ * mapDispatchtoProps contains fetchProject
+ * Project show item container for showing the content
+ * Project sidebar component
+* Comment show component
+ * mapStatetoProps contains project id
+* Comment form component
 
 ![](https://i.imgur.com/SbYOryV.png)
 
 ***
 
-## Project create view (project create container)
-* Add pictures
-* Add step button
-* Submit button
+## Project create view 
+* Project form container
+ * add image input field 
+ * Project step component (for each step of project)
+  * each step has a picture and text
+* Add step button to render a new project step component
+* Publish blueprint that dispatches createProject 
 
 ![](https://i.imgur.com/ip5ViqV.png)
-
-***
-
-## Project Search view / featured View (project index container)
-* list of results (with favorites and comments)
