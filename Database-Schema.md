@@ -1,13 +1,16 @@
 ```
 ## Users
-* Username
-* Email
-* Password_digest
-* Collection (association)
-* Given likes or followed (association)
-* Created projects (association)
-* Written Comments (association)
-* Time stamps
+
+| Column          | Data Type | Details  |
+|-----------------|-----------|----------|
+| username        | string    | not null |
+| password_digest | string    | not null |
+| session_token   | string    | not null |
+| created_at      | dateTime  | not null |
+| updated_at      | dateTime  | not null |
+
+* Add index on username
+
 
 ## Projects
 * Title
