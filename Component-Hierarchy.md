@@ -54,7 +54,7 @@
 ## Project page view (project show container)
 * Project show component
     * mapStatetoProps contains project name, author, category and pictures
-    * mapDispatchtoProps contains fetchProject and fetchComments
+    * mapDispatchtoProps contains fetchProject, fetchCategory and fetchComments
     * Project show item container for showing the content
     * Project sidebar component
 * Comment show component
