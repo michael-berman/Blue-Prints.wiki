@@ -15,6 +15,7 @@
 * author_id
 * category_id (have it validate within an array)
 * Comments (association)
+* Pictures (assocation)
 * Favorites/ likes (association)
 * Timestamps
 
@@ -24,11 +25,16 @@
 * project_id
 * Time Stamps
 
+## Pictures
+* Url
+* project_id
+* Time Stamps
+
 ## Categories
 * Title
-* Timestamps
+* Time stamps
 
 ## Likes/ favorites
 * author_id
 * project_id
-* Timestamps
+* Time stamps
