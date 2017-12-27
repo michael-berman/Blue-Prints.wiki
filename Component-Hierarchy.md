@@ -76,3 +76,7 @@
 * Publish blueprint that dispatches createProject 
 
 ![](https://i.imgur.com/ip5ViqV.png)
+
+# Bonus (Will work on these once the above are finished)
+* Category Show Page
+* Category Create Page
