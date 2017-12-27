@@ -1,6 +1,6 @@
 ## Frontend Routes
 
-* /home => Home page
+* / => Home page
 * /login
 * /users/:user_id => For member profile and own project collection
 * /register (signup)
