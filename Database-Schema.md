@@ -1,5 +1,5 @@
 ```
-Users
+## Users
 * Username
 * Email
 * Password_digest
@@ -9,7 +9,7 @@ Users
 * Written Comments (association)
 * Timestamps
 
-Projects
+## Projects
 * Title
 * Body
 * author_id
@@ -18,17 +18,17 @@ Projects
 * Favorites/ likes (association)
 * Timestamps
 
-Comments
+## Comments
 * Body
 * author_id
 * project_id
 * Time Stamps
 
-Categories
+## Categories
 * Title
 * Timestamps
 
-Likes/ favorites
+## Likes/ favorites
 * author_id
 * project_id
 * Timestamps
