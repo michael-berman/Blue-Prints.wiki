@@ -8,12 +8,15 @@
 * /project/new => To create to project
 * /project/:project_id/edi => Edit page for specific project
 
-## Backend Routes
-# Users
+***
+
+# Backend Routes
+
+## Users
 * GET /api/users => returns the user information for the User Search feature
 * POST /api/users => sign up
 
-# Projects
+## Projects
 * GET /api/projects => returns projects that are recent
 * GET /api/projects/featured => returns projects that have most follows
 * GET /api/projects/:project_id => returns specific project depending on id
@@ -21,20 +24,20 @@
 * PATCH /api/projects/:project_id => edit a project
 * DELETE /api/project/:project_id => remove a project
 
-# Images 
+## Images 
 * GET /api/projects/:project_id/images => returns images for a specific project
 * POST /api/projects/:project_id/images => Upload an image for a specific project
 * DELETE /api/images/:image_id=> remove an image on a project
 
-# Comments
+## Comments
 * GET /api/projects/:project_id/comments => returns comments for a specific project
 * POST /api/projects/:project_id/comments => create a comment for a specific project
 * DELETE /api/comments/:comment_id => remove a comment on a project
 
-# Favorites (Bonus, once rest of features of finished)
+## Favorites (Bonus, once rest of features are finished)
 * GET /api/projects/:project_id/favorites => returns favorites for a specific project
 * POST /api/projects/:project_id/favorites => create a favorites for a specific project
 * DELETE /api/projects/:project_id/favorites/:favorite_id=> remove a favorite on a project
 
-# Categories
+## Categories (Bonus, once rest of features are finished)
 * GET /api/categories/:categories_id => returns projects for certain category
