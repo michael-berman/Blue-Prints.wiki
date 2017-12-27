@@ -6,7 +6,8 @@
 
 ## Navbar
 * Image link to homepage with BluePrints headline
-* Create Project Button
+* Project search text input
+   *
 * Login/ Signup links
 
 ## Footer
