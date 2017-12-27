@@ -8,11 +8,25 @@
 * Image link to homepage with BluePrints headline
 * Project search text input
  * Project Search Component 
-  * (Will be also used to Project featured view)
+  * Will be also used to Project featured view
  * Project Search Container
   * (Give state of projects that were rendered using keywords to mapStatetoProps)
   * Dispatch will have fetch posts for specific keywords
-* Login/ Signup links
+* Feature button
+  * Project Feature Component (for now)
+  * mapStatetoProps for fetched projects 
+  * mapDispatchtoProps for thunk action (fetchSearchedProjects)
+* Create Project button
+ * Project form component
+ * mapStatetoProps for the state of the input fields
+ * mapDispatchtoProps for dispatching createProject
+* Login/Signup links
+ * Session form component
+ * mapStatetoProps for state of input fields
+ * mapDispatchtoProps for dispatching fetchCurrentUser
+ * Form will change according to which link was pressed
+
+
 
 ## Footer
 
