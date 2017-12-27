@@ -5,12 +5,15 @@
 * Footer
 
 ## Navbar
-/**
 * Image link to homepage with BluePrints headline
 * Project search text input
-
+ * Project Search Component 
+  * (Will be also used to Project featured view)
+ * Project Search Container
+  * (Give state of projects that were rendered using keywords to mapStatetoProps)
+  * Dispatch will have fetch posts for specific keywords
 * Login/ Signup links
-*/
+
 ## Footer
 
 ***
