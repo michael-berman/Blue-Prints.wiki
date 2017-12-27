@@ -26,9 +26,10 @@
  * mapDispatchtoProps for dispatching fetchCurrentUser
  * Form will change according to which link was pressed
 
-
-
 ## Footer
+* Footer component
+ * LinkedIn link
+ * Github repo link
 
 ***
 
