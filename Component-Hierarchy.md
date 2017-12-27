@@ -1,7 +1,7 @@
 # General
 ## App
 * Navbar
-* MainApp (all following pages will contain in this component)
+* MainApp (all following pages will be in this component)
 * Footer
 
 ## Navbar
