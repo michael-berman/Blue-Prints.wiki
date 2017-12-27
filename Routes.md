@@ -7,7 +7,8 @@
 * /featured => This is for projects that have many follows
 * /project/:project_id => Show page for specific project and comments will be fetched automatically
 * /project/new => To create to project
-* /project/:project_id/edi => Edit page for specific project
+* /project/:project_id/edit => Edit page for specific project
+* /category/:category_id => Renders projects for that category (similar to featured page)
 
 ***
 
@@ -17,10 +18,14 @@
 * GET /api/users => returns the user information for the User Search feature
 * POST /api/users => sign up
 
+## Session
+* GET /api/session => returns the user information
+* delete /api/session => deleting current user
+
 ## Projects
 * GET /api/projects => returns projects that are recent
 * GET /api/projects/featured => returns projects that have most follows
-* GET /api/projects/:project_id => returns specific project depending on id
+* GET /api/projects/:project_id => returns specific project depending on id along with comments and favorites
 * POST /api/projects => creates a project
 * PATCH /api/projects/:project_id => edit a project
 * DELETE /api/projects/:project_id => remove a project
@@ -31,12 +36,10 @@
 * DELETE /api/images/:image_id=> remove an image on a project
 
 ## Comments
-* GET /api/projects/:project_id/comments => returns comments for a specific project
 * POST /api/projects/:project_id/comments => create a comment for a specific project
 * DELETE /api/comments/:comment_id => remove a comment on a project
 
 ## Favorites (Bonus, once rest of features are finished)
-* GET /api/projects/:project_id/favorites => returns favorites for a specific project
 * POST /api/projects/:project_id/favorites => create a favorites for a specific project
 * DELETE /api/projects/:project_id/favorites/:favorite_id=> remove a favorite on a project
 
