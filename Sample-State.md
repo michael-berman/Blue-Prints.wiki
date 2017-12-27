@@ -84,9 +84,10 @@
     show: ["already following this project"],
   },
   session: {
-    id: 7,
-    username: "mberman",
-    email: "mberman@example.com",
+    currentUser: {
+      id: 7,
+      username: "mberman"
+    }
   }
 }
 ```
