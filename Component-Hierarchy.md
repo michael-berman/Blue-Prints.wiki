@@ -5,11 +5,12 @@
 * Footer
 
 ## Navbar
+/**
 * Image link to homepage with BluePrints headline
 * Project search text input
-| + | - sample
-* Login/ Signup links
 
+* Login/ Signup links
+*/
 ## Footer
 
 ***
