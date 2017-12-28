@@ -5,7 +5,6 @@
 [Database Schema](database-schema)
 ***
 [MVP List](mvp-list)
-[Sample State](sample-state)
 ***
 [Routes](routes)
 ***
