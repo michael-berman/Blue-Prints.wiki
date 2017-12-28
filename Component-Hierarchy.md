@@ -44,14 +44,14 @@
     * Only difference between login and signup in the form is the email field for signup
     * Google button for login/signup with google login component (bonus)
     * mapStatetoProps give state to input fields
-    * mapDispatchtoProps contains fetchCurrentUser
+    * mapDispatchtoProps contains fetchCurrentUser for login and createUser for signup
 * Article html element for welcome to blue prints
 
 ![](https://i.imgur.com/Z3HPV28.png)
 
 ***
 
-## Project page view (project show container)
+## Project page view
 * Project show component
     * mapStatetoProps contains project name, author, category and pictures
     * mapDispatchtoProps contains fetchProject, fetchCategory and fetchComments
@@ -79,4 +79,4 @@
 
 # Bonus (Will work on these once the above are finished)
 * Category Show Page
-* Category Create Page
+* Favorites for a project show page
