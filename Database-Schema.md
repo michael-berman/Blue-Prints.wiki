@@ -1,4 +1,4 @@
-```
+
 ## Users
 
 | Column          | Data Type | Details  |
@@ -10,34 +10,77 @@
 | updated_at      | dateTime  | not null |
 
 * Add index on username
+* has_many projects
+* has_many comments
+* has_many favorites
 
+***
 
 ## Projects
-* Title
-* Body
-* author_id
-* category_id (have it validate within an array)
-* Comments (association)
-* Pictures (assocation)
-* Favorites/ likes (association)
-* Timestamps
+
+| Column      | Data Type | Details  |
+|-------------|-----------|----------|
+| title       | string    | not null |
+| body        | string    | not null |
+| author_id   | integer   | not null |
+| category_id | integer   | not null |
+| created_at  | dateTime  | not null |
+| updated_at  | dateTime  | not null |
+
+* belongs_to author
+* has_many comments (association)
+* has_many pictures (assocation)
+* has_many favorites (association)
+* Add index on title (for search by keywords)
+* Add index on author_id
+* Add index on category_id
+
+***
 
 ## Comments
-* Body
-* author_id
-* project_id
-* Time Stamps
+| Column      | Data Type | Details  |
+|-------------|-----------|----------|
+| body        | string    | not null |
+| author_id   | integer   | not null |
+| project_id  | integer   | not null |
+| created_at  | dateTime  | not null |
+| updated_at  | dateTime  | not null |
+
+* belongs_to author (association)
+* belongs_to project (association)
+
+***
 
 ## Pictures
-* Url
-* project_id
-* Time Stamps
+| Column      | Data Type | Details  |
+|-------------|-----------|----------|
+| url         | string    | not null |
+| project_id  | integer   | not null |
+| created_at  | dateTime  | not null |
+| updated_at  | dateTime  | not null |
+
+* belongs_to project (association)
+
+***
 
 ## Categories
-* Title
-* Time stamps
+| Column      | Data Type | Details  |
+|-------------|-----------|----------|
+| title       | string    | not null |
+| created_at  | dateTime  | not null |
+| updated_at  | dateTime  | not null |
 
-## Likes/ favorites
-* author_id
-* project_id
-* Time stamps
+* Add index on title
+
+***
+
+## Favorites
+| Column      | Data Type | Details  |
+|-------------|-----------|----------|
+| author_id   | integer   | not null |
+| project_id  | integer   | not null |
+| created_at  | dateTime  | not null |
+| updated_at  | dateTime  | not null |
+
+* belongs_to author (association)
+* belongs_to project (association)
