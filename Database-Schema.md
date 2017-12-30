@@ -37,6 +37,20 @@
 
 ***
 
+## Steps
+| Column      | Data Type | Details  |
+|-------------|-----------|----------|
+| text        | string    | not null |
+| project_id  | integer   | not null |
+| created_at  | dateTime  | not null |
+| updated_at  | dateTime  | not null |
+
+* belongs_to project (association)
+* has_many pictures (association)
+* has_many videos (association)
+
+***
+
 ## Comments
 | Column      | Data Type | Details  |
 |-------------|-----------|----------|
@@ -55,13 +69,29 @@
 | Column      | Data Type | Details  |
 |-------------|-----------|----------|
 | url         | string    | not null |
-| project_id  | integer   | not null |
+| step_id     | integer   | not null |
 | created_at  | dateTime  | not null |
 | updated_at  | dateTime  | not null |
 
 * belongs_to project (association)
+* belongs_to step (association)
 
 ***
+
+## Videos
+| Column      | Data Type | Details  |
+|-------------|-----------|----------|
+| url         | string    | not null |
+| step_id     | integer   | not null |
+| created_at  | dateTime  | not null |
+| updated_at  | dateTime  | not null |
+
+* belongs_to project (association)
+* belongs_to step (association)
+
+***
+
+# Bonus Schema
 
 ## Categories
 | Column      | Data Type | Details  |
