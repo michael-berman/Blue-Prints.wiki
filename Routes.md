@@ -10,6 +10,7 @@
     * Renders Projects that have many favorites
 * /project/:project_id
     * Renders specific project along with its comments
+    * Renders all of the steps accordingly
 * /project/new 
     * Creates to project
 * /project/:project_id/edit
@@ -46,6 +47,20 @@
     * Edits a project
 * DELETE /api/projects/:project_id 
     * Remove a project
+
+## Steps
+* GET /api/projects/:project_id/steps 
+    * Returns steps for a specific project
+* POST /api/projects/:project_id/steps
+    * Uploads a step for a specific project
+
+## Videos 
+* GET /api/projects/:project_id/videos 
+    * Returns videos for a specific project
+* POST /api/projects/:project_id/videos
+    * Uploads an video for a specific project
+* DELETE /api/videos/:video_id
+    * Removes an video on a project
 
 ## Images 
 * GET /api/projects/:project_id/images 
