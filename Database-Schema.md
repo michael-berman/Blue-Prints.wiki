@@ -30,6 +30,8 @@
 * belongs_to author
 * has_many comments (association)
 * has_many pictures (assocation)
+* has_many videos (assocation)
+* has_many steps (assocation)
 * has_many favorites (association)
 * Add index on title (for search by keywords)
 * Add index on author_id
