@@ -42,7 +42,7 @@
 ## Steps
 | Column      | Data Type | Details  |
 |-------------|-----------|----------|
-| text        | string    | not null |
+| description | string    | not null |
 | project_id  | integer   | not null |
 | created_at  | dateTime  | not null |
 | updated_at  | dateTime  | not null |
