@@ -70,7 +70,7 @@
 ## Project create view 
 * Project form container
     * add image input field 
-    * Project step component (for each step of project)
+    * Project step Item component (for each step of project)
         * each step has a picture and text
 * Add step button to render a new project step component
 * Publish blueprint that dispatches createProject 
