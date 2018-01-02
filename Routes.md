@@ -27,6 +27,8 @@
     * Returns the user information for the User Search feature
 * POST /api/users
     * Creates a user
+* GET /api/users/:user_id
+    * Returns user information for specific user with projects
 
 ## Session
 * GET /api/session 
