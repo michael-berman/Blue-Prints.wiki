@@ -43,6 +43,7 @@
 ## Steps
 | Column      | Data Type | Details  |
 |-------------|-----------|----------|
+| header      | string    | not null |
 | description | string    | not null |
 | project_id  | integer   | not null |
 | created_at  | dateTime  | not null |
